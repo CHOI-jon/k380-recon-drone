@@ -104,6 +104,5 @@ python ground_station.py --pi <파이 주소> --telem-from-pi               # �
 [AGPL-3.0](LICENSE). 탐지 모델은 Ultralytics YOLOv8(AGPL-3.0)을 기반으로 학습했습니다.
 사용한 공개 소프트웨어: [ArduPilot](https://ardupilot.org), [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics), [ncnn](https://github.com/Tencent/ncnn), [VisDrone](https://github.com/VisDrone/VisDrone-Dataset), [Leaflet](https://leafletjs.com).
 
-## 지도교수 · 저자
-- 지도교수: 지수환 (강원대학교 디지털밀리터리학과)
-- 최종우 (Jongwoo Choi)
+##  연구 지원
+- 본 연구는 2026년도 과학기술정보통신부 및 정보통신기획평가원의 'SW중심대학사업' 지원을 받아 수행되었음(2025-0-00058).
