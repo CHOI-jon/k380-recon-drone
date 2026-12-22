@@ -1,3 +1,7 @@
-# venv는 반드시 --system-site-packages 로 생성 (apt의 picamera2를 쓰기 위해)
+# Raspberry Pi OS: install python3-picamera2 and python3-opencv via apt.
+# Create the venv with --system-site-packages (see README.md).
 ultralytics
 aiohttp
+ncnn
+pymavlink
+numpy
