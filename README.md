@@ -99,7 +99,7 @@ docs/      시연 GIF, 기체 사진(docs/images)
 ```
 
 <a id="demo"></a>
-## 빠른 시작 — 하드웨어 없이 체험 (Windows/macOS/Linux)
+## 지상 대시보드 시뮬레이션 실행 방법 (Windows/macOS/Linux)
 
 ```bash
 git clone https://github.com/CHOI-jon/k380-recon-drone.git
@@ -108,6 +108,7 @@ python -m pip install -r requirements-ground.txt
 python ground_station.py --sim-telem --sim-pi      # Windows는 run_sim.bat
 ```
 브라우저에서 http://localhost:5000 을 열면 모의 비행 데이터와 가상 탐지 결과로 지도와 객체 목록이 채워집니다.
+본 시뮬레이션은 지상 대시보드의 동작 확인을 위한 기능으로, 가상 비행 데이터 및 객체 탐지 결과를 사용하며 논문의 실험 결과와는 무관합니다.
 
 ## 실제 운용
 
